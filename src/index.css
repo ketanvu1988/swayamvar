@@ -1,0 +1,8 @@
+p{font-size:clamp(10px, 1vw + 0.1rem, 20px);}
+
+
+.profile_dtl h4{
+  color:darkcyan;
+}
+
+.img-view-div{height:60vh;}

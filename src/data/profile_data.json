@@ -1,0 +1,322 @@
+[
+  {
+    "id": 1,
+    "name": "Ketan V Urkude",
+    "gender": "Male",
+    "age": 37,
+    "dob": "1988-05-12",
+    "height": "5'8\"",
+    "weight": "70 kg",
+    "marital_status": "Never Married",
+    "blood_group": "B+",
+    "religion": "Hindu",
+    "caste": "Kunbi",
+    "mother_tongue": "Marathi",
+    "nationality": "Indian",
+    "location": "Nagpur, Maharashtra",
+    "contact": {
+      "email": "ketan.urkude@example.com",
+      "phone": "+91-9876543210"
+    },
+    "education": {
+      "highest_qualification": "M.Sc (Computer Science)",
+      "additional_qualifications": ["PGDCS", "Diploma in Computer Engineering"],
+      "college": "Pune University",
+      "school": "Modern English School, Nagpur"
+    },
+    "profession": {
+      "designation": "Assistant Manager (Software Developer)",
+      "organization": "Virtual Galaxy Infotech Pvt. Ltd.",
+      "experience_years": 8,
+      "skills": ["Java", "Spring MVC", "Spring Boot", "Oracle", "PostgreSQL", "REST API", "HTML, CSS, JS"],
+      "annual_income": "₹10 - ₹12 LPA"
+    },
+    "family_details": {
+      "father_name": "Vilas Urkude",
+      "father_occupation": "Retired Government Employee",
+      "mother_name": "Sunita Urkude",
+      "mother_occupation": "Homemaker",
+      "siblings": [
+        {
+          "name": "Priyanka Urkude",
+          "relation": "Sister",
+          "marital_status": "Married",
+          "profession": "Software Developer"
+        }
+      ],
+      "family_type": "Nuclear",
+      "family_values": "Moderate",
+      "native_place": "Nagpur, Maharashtra"
+    },
+    "health_details": {
+      "diet": "Occasionally Non-Vegetarian",
+      "smoking": "No",
+      "drinking": "Occasionally",
+      "medical_conditions": "None",
+      "fitness_routine": "Regular gym and morning walks"
+    },
+    "interests": {
+      "hobbies": ["Traveling", "Playing Guitar", "Cooking", "Gaming"],
+      "favourite_music": ["Soft Rock", "Instrumental", "Bollywood Classics"],
+      "favourite_movies": ["Inception", "Interstellar", "3 Idiots"],
+      "sports": ["Cricket", "Badminton"],
+      "reading": ["Technology Blogs", "Motivational Books"]
+    },
+    "personality": {
+      "traits": ["Confident", "Caring", "Responsible", "Ambitious"],
+      "languages_known": ["English", "Hindi", "Marathi"],
+      "about_myself": "Im a passionate software developer who loves coding, traveling, and exploring new things. I believe in mutual respect, understanding, and growing together in life. Family and simplicity are my biggest strengths."
+    },
+    "preferences": {
+      "looking_for": "Female",
+      "age_range": "26 - 33",
+      "height_preference": "5'0\" - 5'7\"",
+      "marital_status": "Never Married",
+      "education": "Graduate or Postgraduate",
+      "occupation": "Professional",
+      "location": "Preferably Maharashtra or nearby states",
+      "expectations": "Looking for someone who is kind, family-oriented, and supportive."
+    },
+    "photo": ["https://nonevernot.xyz/images/bdata_2.jpg","https://nonevernot.xyz/images/bdata_1.jpeg","https://nonevernot.xyz/images/bdata_3.jpeg"]
+  },
+  {
+    "id": 2,
+    "name": "Rohan Mehta",
+    "gender": "Male",
+    "age": 29,
+    "dob": "1996-03-18",
+    "height": "5'10\"",
+    "weight": "74 kg",
+    "marital_status": "Never Married",
+    "blood_group": "O+",
+    "religion": "Hindu",
+    "caste": "Vaishya",
+    "mother_tongue": "Gujarati",
+    "nationality": "Indian",
+    "location": "Mumbai, Maharashtra",
+    "contact": {
+      "email": "rohan.mehta@example.com",
+      "phone": "+91-9876501234"
+    },
+    "education": {
+      "highest_qualification": "MBA (Finance)",
+      "additional_qualifications": ["B.Com (Hons)"],
+      "college": "NMIMS, Mumbai",
+      "school": "St. Xavier’s High School, Mumbai"
+    },
+    "profession": {
+      "designation": "Business Analyst",
+      "organization": "TCS",
+      "experience_years": 6,
+      "skills": ["Data Analysis", "Excel", "Power BI", "SQL", "Tableau"],
+      "annual_income": "₹8 - ₹10 LPA"
+    },
+    "family_details": {
+      "father_name": "Rajesh Mehta",
+      "father_occupation": "Businessman",
+      "mother_name": "Rita Mehta",
+      "mother_occupation": "Homemaker",
+      "siblings": [
+        {
+          "name": "Nidhi Mehta",
+          "relation": "Sister",
+          "marital_status": "Married",
+          "profession": "Chartered Accountant"
+        }
+      ],
+      "family_type": "Joint",
+      "family_values": "Traditional",
+      "native_place": "Ahmedabad, Gujarat"
+    },
+    "health_details": {
+      "diet": "Vegetarian",
+      "smoking": "No",
+      "drinking": "No",
+      "medical_conditions": "None",
+      "fitness_routine": "Jogging and Yoga"
+    },
+    "interests": {
+      "hobbies": ["Cricket", "Photography", "Traveling", "Fitness"],
+      "favourite_music": ["Bollywood", "Pop"],
+      "favourite_movies": ["Lagaan", "3 Idiots"],
+      "sports": ["Cricket", "Tennis"],
+      "reading": ["Business and Finance Magazines"]
+    },
+    "personality": {
+      "traits": ["Disciplined", "Friendly", "Positive Thinker"],
+      "languages_known": ["English", "Hindi", "Gujarati"],
+      "about_myself": "I am a fitness enthusiast who enjoys a balanced lifestyle. I value honesty, simplicity, and family bonding."
+    },
+    "preferences": {
+      "looking_for": "Female",
+      "age_range": "23 - 29",
+      "height_preference": "5'0\" - 5'6\"",
+      "marital_status": "Never Married",
+      "education": "Graduate or Postgraduate",
+      "occupation": "Any Professional",
+      "location": "Maharashtra or Gujarat",
+      "expectations": "A partner who values health, positivity, and togetherness."
+    },
+    "photo": ["https://randomuser.me/api/portraits/men/32.jpg"]
+  },
+  {
+    "id": 3,
+    "name": "Priya Verma",
+    "gender": "Female",
+    "age": 25,
+    "dob": "2000-01-09",
+    "height": "5'5\"",
+    "weight": "55 kg",
+    "marital_status": "Never Married",
+    "blood_group": "A+",
+    "religion": "Hindu",
+    "caste": "Brahmin",
+    "mother_tongue": "Hindi",
+    "nationality": "Indian",
+    "location": "Nagpur, Maharashtra",
+    "contact": {
+      "email": "priya.verma@example.com",
+      "phone": "+91-9876549870"
+    },
+    "education": {
+      "highest_qualification": "MBBS",
+      "additional_qualifications": ["MD (Internal Medicine)"],
+      "college": "Government Medical College, Nagpur",
+      "school": "St. Joseph’s Convent, Nagpur"
+    },
+    "profession": {
+      "designation": "Doctor",
+      "organization": "Care Hospital, Nagpur",
+      "experience_years": 3,
+      "skills": ["Diagnosis", "Patient Care", "Critical Thinking"],
+      "annual_income": "₹9 - ₹11 LPA"
+    },
+    "family_details": {
+      "father_name": "Arun Verma",
+      "father_occupation": "Bank Manager",
+      "mother_name": "Kavita Verma",
+      "mother_occupation": "Teacher",
+      "siblings": [
+        {
+          "name": "Rohit Verma",
+          "relation": "Brother",
+          "marital_status": "Unmarried",
+          "profession": "Civil Engineer"
+        }
+      ],
+      "family_type": "Nuclear",
+      "family_values": "Moderate",
+      "native_place": "Bhopal, Madhya Pradesh"
+    },
+    "health_details": {
+      "diet": "Vegetarian",
+      "smoking": "No",
+      "drinking": "No",
+      "medical_conditions": "None",
+      "fitness_routine": "Morning walks and meditation"
+    },
+    "interests": {
+      "hobbies": ["Reading", "Cooking", "Traveling"],
+      "favourite_music": ["Classical", "Soft Pop"],
+      "favourite_movies": ["Dear Zindagi", "Zindagi Na Milegi Dobara"],
+      "sports": ["Badminton", "Yoga"],
+      "reading": ["Health and Psychology Books"]
+    },
+    "personality": {
+      "traits": ["Caring", "Empathetic", "Calm"],
+      "languages_known": ["English", "Hindi", "Marathi"],
+      "about_myself": "I am a doctor who loves helping others and living a balanced life. I believe in mutual respect and emotional support in relationships."
+    },
+    "preferences": {
+      "looking_for": "Male",
+      "age_range": "28 - 35",
+      "height_preference": "5'7\" - 6'0\"",
+      "marital_status": "Never Married",
+      "education": "Graduate or Postgraduate",
+      "occupation": "Doctor, Engineer, or IT Professional",
+      "location": "Maharashtra or nearby",
+      "expectations": "Looking for a caring, understanding, and well-settled partner."
+    },
+    "photo": ["https://randomuser.me/api/portraits/women/68.jpg"]
+  },
+  {
+    "id": 4,
+    "name": "Karan Patel",
+    "gender": "Male",
+    "age": 30,
+    "dob": "1995-07-21",
+    "height": "6'0\"",
+    "weight": "78 kg",
+    "marital_status": "Never Married",
+    "blood_group": "B+",
+    "religion": "Hindu",
+    "caste": "Patel",
+    "mother_tongue": "Gujarati",
+    "nationality": "Indian",
+    "location": "Ahmedabad, Gujarat",
+    "contact": {
+      "email": "karan.patel@example.com",
+      "phone": "+91-9876005678"
+    },
+    "education": {
+      "highest_qualification": "B.Arch",
+      "additional_qualifications": ["M.Arch (Urban Design)"],
+      "college": "CEPT University, Ahmedabad",
+      "school": "Delhi Public School, Ahmedabad"
+    },
+    "profession": {
+      "designation": "Architect",
+      "organization": "UrbanScape Designs",
+      "experience_years": 7,
+      "skills": ["AutoCAD", "Revit", "3D Modelling", "Project Planning"],
+      "annual_income": "₹12 - ₹14 LPA"
+    },
+    "family_details": {
+      "father_name": "Harish Patel",
+      "father_occupation": "Businessman",
+      "mother_name": "Jaya Patel",
+      "mother_occupation": "Homemaker",
+      "siblings": [
+        {
+          "name": "Dhruv Patel",
+          "relation": "Brother",
+          "marital_status": "Unmarried",
+          "profession": "MBA Student"
+        }
+      ],
+      "family_type": "Joint",
+      "family_values": "Traditional",
+      "native_place": "Surat, Gujarat"
+    },
+    "health_details": {
+      "diet": "Vegetarian",
+      "smoking": "No",
+      "drinking": "No",
+      "medical_conditions": "None",
+      "fitness_routine": "Gym 4 days a week"
+    },
+    "interests": {
+      "hobbies": ["Designing", "Traveling", "Photography"],
+      "favourite_music": ["Indie", "Instrumental"],
+      "favourite_movies": ["Inception", "Zindagi Na Milegi Dobara"],
+      "sports": ["Cricket", "Table Tennis"],
+      "reading": ["Architecture Journals", "Fiction"]
+    },
+    "personality": {
+      "traits": ["Creative", "Practical", "Soft-spoken"],
+      "languages_known": ["English", "Hindi", "Gujarati"],
+      "about_myself": "Im a creative architect who enjoys building spaces that inspire people. I value culture, family, and genuine relationships."
+    },
+    "preferences": {
+      "looking_for": "Female",
+      "age_range": "24 - 30",
+      "height_preference": "5'0\" - 5'6\"",
+      "marital_status": "Never Married",
+      "education": "Graduate or Postgraduate in any field",
+      "occupation": "Professional",
+      "location": "Preferably Gujarat or nearby",
+      "expectations": "Looking for a cheerful, supportive, and family-oriented partner."
+    },
+    "photo": ["https://randomuser.me/api/portraits/men/50.jpg"]
+  }
+]
